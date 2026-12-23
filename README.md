@@ -46,7 +46,7 @@ R, F, M ko 1-5 score (percent rank). Champions, Loyal, Potential Loyalists, New 
 Recommendations: `reports/ecommerce_report.xlsx` > Segments.
 
 ## Power BI Dashboard
-In progress: 2 of 4 pages started (Executive Overview, Sales). MySQL scripts are written but not yet run.
+4 pages built: Executive Overview, Sales, Customers, Profitability. MySQL scripts are written but not yet run.
 
 ## Key Insights and Recommendations
 [reports/business_insights.md](reports/business_insights.md)
@@ -57,7 +57,17 @@ In progress: 2 of 4 pages started (Executive Overview, Sales). MySQL scripts are
 ![Discount](images/discount_impact.png)
 
 ## Dashboard Screenshots
-Dashboard banane ke baad yahan add karein: `images/dashboard_screenshots/`
+
 
 ## Project Structure
 data/ (raw, processed) | notebooks/ | src/ | sql/ | powerbi/ | reports/ | images/ | run_all.py
+
+## Power BI Screenshots
+
+![Page 1](images/dashboard_screenshots/page1.png)
+
+![Page 2](images/dashboard_screenshots/page2.png)
+
+![Page 3](images/dashboard_screenshots/page3.png)
+
+![Page 4](images/dashboard_screenshots/page4.png)
