@@ -1,73 +1,125 @@
 # E-Commerce Sales & Business Performance Analytics
-> **Synthetic data** (seed 42). Kisi real company ka data nahi.
+
+An end-to-end data analytics project that studies sales, profitability and customer behaviour using Python, Excel and Power BI.
+
+> **Note:** The dataset is **synthetic** (generated with a fixed random seed). It does not belong to any real company, and the findings describe this dataset only.
 
 ## Business Problem
-Revenue dikhta hai, par ye saaf nahi ki profit kahan se aata hai, kaunse customers chhoot rahe hain aur discount ka asar kya hai.
+
+Revenue alone does not show where profit comes from, which customers are slipping away, or how discounts affect margin.
 
 ## Objectives
-Sales trends, product aur category performance, profitability, customer behaviour aur segmentation samajhna.
+
+- Track revenue, profit and order trends over time.
+- Compare category, product and city performance.
+- Segment customers by purchasing behaviour.
+- Measure the effect of discounts on profitability.
 
 ## Dataset
-20,000 synthetic orders, Jan 2024 se Nov 2026. Fields: order, customer, date, product, category, subcategory,
-quantity, price, discount, cost, revenue, profit, payment, city, state, segment, status.
+
+- 20,000 orders from January 2024 to November 2026.
+- 29,337 raw line items, 28,960 after cleaning.
+- Fields: order, customer, order date, product, category, subcategory, quantity, unit price, discount, cost price, revenue, profit, payment method, city, state, customer segment and order status.
 
 ## Tools
-Python, Pandas, NumPy, Matplotlib, MySQL 8, Excel (openpyxl), Power BI, Power Query, DAX
 
-## How to Run
-1. Python 3.10+ install karein, ye folder VS Code mein kholein.
-2. `python run_all.py` (RFM, Excel, insights, charts)
-3. MySQL ke saath: `python run_all.py --mysql` (MySQL Server 8.0+ chalu hona chahiye)
-4. Notebook: `notebooks/data_analysis.ipynb` > Run All
-5. Dashboard: `powerbi/BUILD_GUIDE.md`
+Python, Pandas, NumPy, Matplotlib, Excel (openpyxl), Power BI, DAX, SQL (MySQL scripts)
 
 ## Data Cleaning
-Text aur date formats standardise, duplicates remove, missing values recover ya `Unknown`, invalid rows remove.
-Log: `reports/cleaning_log.txt`
 
-## SQL Analysis
-`sql/database_schema.sql`, `business_queries.sql` (10 questions), `data_analysis.sql` (CASE, subquery, retention, RFM).
-Joins, CTEs, RANK, DENSE_RANK, LAG, LEAD use hue hain.
+- Standardised text and mixed date formats.
+- Removed duplicate records.
+- Recovered missing values where possible, otherwise marked them `Unknown`.
+- Removed invalid rows.
+- Created revenue, cost and profit columns.
 
-## Metrics
-| Metric | Formula (sirf Delivered) |
+## Key Metrics
+
+Sales metrics include **delivered orders only**.
+
+| Metric | Value |
 |---|---|
-| Revenue | quantity x price x (1 - discount) |
-| Profit | revenue - quantity x cost price |
-| Total Orders / Customers | distinct count |
-| AOV | revenue / orders |
-| Profit Margin | profit / revenue |
-| MoM Growth | (current - previous) / previous |
-| Repeat Rate | 2+ orders wale / total customers |
-| Retention | pichhle mahine ke wapas aaye / pichhle mahine ke customers |
+| Total Revenue | ₹7.48 Cr |
+| Total Profit | ₹1.32 Cr |
+| Profit Margin | 17.6% |
+| Total Orders | 17,545 |
+| Total Customers | 3,431 |
+| Average Order Value | ₹4,263 |
+| Repeat Customer Rate | 77.44% |
 
 ## Customer Segmentation (RFM)
-R, F, M ko 1-5 score (percent rank). Champions, Loyal, Potential Loyalists, New or Occasional, At Risk, Lost.
-Recommendations: `reports/ecommerce_report.xlsx` > Segments.
+
+Customers are scored from 1 to 5 on Recency, Frequency and Monetary value, then grouped into six segments.
+
+| Segment | Customers | Revenue Share | Recommended Action |
+|---|---|---|---|
+| Champions | 721 | 52.1% | Loyalty rewards and early access |
+| At Risk | 559 | 18.0% | Targeted win-back campaigns |
+| Loyal Customers | 458 | 14.5% | Cross-selling and referrals |
+| Potential Loyalists | 667 | 11.8% | Personalised offers |
+| Lost | 814 | 2.3% | Low-cost reactivation |
+| New or Occasional | 212 | 1.3% | Encourage a second order |
+
+## Key Insights
+
+1. Electronics brings about 53% of revenue but has a margin of only 7.5%.
+2. Fashion earns the highest profit among all categories.
+3. Orders with a 30% discount lose money (−9.4% margin).
+4. Sales peak in October and November.
+5. Mumbai, Delhi and Bengaluru are the top cities by revenue.
+6. UPI is the most used payment method (about 42% of delivered orders).
+7. Champions generate more than half of the revenue.
+
+## Recommendations
+
+- Set discount limits by category and avoid loss-making discount levels.
+- Bundle high-margin accessories with low-margin electronics.
+- Prepare stock and delivery capacity before the October–November peak.
+- Prioritise retention of Champions and win-back of At Risk customers.
 
 ## Power BI Dashboard
-4 pages built: Executive Overview, Sales, Customers, Profitability. MySQL scripts are written but not yet run.
 
-## Key Insights and Recommendations
-[reports/business_insights.md](reports/business_insights.md)
+| Page | Contents |
+|---|---|
+| Executive Overview | KPI cards, monthly revenue trend, category sales, revenue vs profit |
+| Sales Performance | City sales, payment methods, top 10 products, monthly trend |
+| Customer Analytics | RFM segments, top 10 customers, repeat rate, new vs returning customers |
+| Profitability Analysis | Margin, category profit, discount impact, top 10 products by profit |
 
-## Charts (Python)
-![Monthly](images/monthly_trend.png)
-![Category](images/category_sales.png)
-![Discount](images/discount_impact.png)
+![Executive Overview](images/dashboard_screenshots/page1.png)
+![Sales Performance](images/dashboard_screenshots/page2.png)
+![Customer Analytics](images/dashboard_screenshots/page3.png)
+![Profitability Analysis](images/dashboard_screenshots/page4.png)
 
-## Dashboard Screenshots
+## SQL Scripts
 
+The `sql/` folder contains a MySQL schema with four tables and queries using joins, subqueries, CTEs and window functions.
+
+These scripts have **not yet been run on a MySQL server**. The results above come from the Python pipeline and Power BI.
+
+## How to Run
+
+1. Install Python 3.10 or later.
+2. Clone this repository and open the folder in VS Code.
+3. Run:
+
+```
+python run_all.py
+```
+
+This creates the data, cleans it and builds the charts, RFM segments, Excel report and insights.
+
+To open the dashboard, use `powerbi/ecommerce_dashboard.pbix` in Power BI Desktop. To refresh its data, update the file paths under **Data source settings**.
 
 ## Project Structure
-data/ (raw, processed) | notebooks/ | src/ | sql/ | powerbi/ | reports/ | images/ | run_all.py
 
-## Power BI Screenshots
-
-![Page 1](images/dashboard_screenshots/page1.png)
-
-![Page 2](images/dashboard_screenshots/page2.png)
-
-![Page 3](images/dashboard_screenshots/page3.png)
-
-![Page 4](images/dashboard_screenshots/page4.png)
+```
+data/        raw and processed CSV files
+notebooks/   exploratory analysis notebook
+src/         Python scripts
+sql/         MySQL schema and queries
+powerbi/     dashboard, DAX measures and build notes
+reports/     Excel report and insights
+images/      charts and dashboard screenshots
+run_all.py   runs the full Python pipeline
+```
