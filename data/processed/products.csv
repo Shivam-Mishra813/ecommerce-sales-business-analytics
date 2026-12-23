@@ -1,0 +1,40 @@
+product_id,product_name,category,subcategory,unit_price,cost_price
+P001,Smartphone A1,Electronics,Mobiles,12999.0,11179.14
+P002,Smartphone Pro X,Electronics,Mobiles,29999.0,25799.14
+P003,Feature Phone,Electronics,Mobiles,1499.0,1289.14
+P004,Laptop 14 i3,Electronics,Laptops,36999.0,32559.12
+P005,Laptop 15 i5,Electronics,Laptops,54999.0,48399.12
+P006,Gaming Laptop,Electronics,Laptops,79999.0,70399.12
+P007,Wireless Earbuds,Electronics,Accessories,1999.0,1299.35
+P008,Power Bank,Electronics,Accessories,1299.0,844.35
+P009,USB Cable,Electronics,Accessories,299.0,194.35
+P010,Men T-Shirt,Fashion,Men,499.0,289.42
+P011,Men Jeans,Fashion,Men,1299.0,753.42
+P012,Men Jacket,Fashion,Men,2499.0,1449.42
+P013,Women Kurti,Fashion,Women,899.0,494.45
+P014,Saree,Fashion,Women,1899.0,1044.45
+P015,Women Top,Fashion,Women,599.0,329.45
+P016,Running Shoes,Fashion,Footwear,2199.0,1363.38
+P017,Sandals,Fashion,Footwear,799.0,495.38
+P018,Formal Shoes,Fashion,Footwear,1799.0,1115.38
+P019,Mixer Grinder,Home & Kitchen,Appliances,3299.0,2441.26
+P020,Air Fryer,Home & Kitchen,Appliances,5999.0,4439.26
+P021,Electric Kettle,Home & Kitchen,Appliances,999.0,739.26
+P022,Non-stick Pan,Home & Kitchen,Cookware,849.0,577.32
+P023,Pressure Cooker,Home & Kitchen,Cookware,1999.0,1359.32
+P024,Knife Set,Home & Kitchen,Cookware,649.0,441.32
+P025,Office Chair,Home & Kitchen,Furniture,6499.0,4939.24
+P026,Study Table,Home & Kitchen,Furniture,4999.0,3799.24
+P027,Bookshelf,Home & Kitchen,Furniture,3499.0,2659.24
+P028,Face Wash,Beauty,Skincare,249.0,124.5
+P029,Sunscreen,Beauty,Skincare,449.0,224.5
+P030,Moisturiser,Beauty,Skincare,399.0,199.5
+P031,Trimmer,Beauty,Grooming,1199.0,683.43
+P032,Hair Dryer,Beauty,Grooming,1499.0,854.43
+P033,Perfume,Beauty,Grooming,999.0,569.43
+P034,SQL Guide,Books,Education,549.0,395.28
+P035,Python Workbook,Books,Education,649.0,467.28
+P036,Aptitude Book,Books,Education,399.0,287.28
+P037,Yoga Mat,Sports,Fitness,699.0,440.37
+P038,Dumbbell Set,Sports,Fitness,2499.0,1574.37
+P039,Skipping Rope,Sports,Fitness,199.0,125.37

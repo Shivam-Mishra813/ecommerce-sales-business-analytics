@@ -1,0 +1,7 @@
+segment,customers,avg_recency_days,avg_orders,revenue,revenue_share_pct,action
+Champions,721,31.56,11.82,38949916.35,52.08,Early access aur loyalty rewards. Bhaari discount ki zaroorat test karke dekhein.
+At Risk,559,390.08,4.01,13453035.75,17.99,Win-back email aur limited time offer. High value wale pehle.
+Loyal Customers,458,97.08,7.29,10849762.25,14.51,"Cross-sell, combo offers, referral program."
+Potential Loyalists,667,81.08,3.04,8791266.15,11.76,"Agle order par chhota incentive, personalised recommendations."
+Lost,814,550.97,1.47,1750633.85,2.34,Sasta reactivation campaign. Zyada budget na lagayein.
+New or Occasional,212,94.33,1.0,992173.95,1.33,Welcome series aur doosra order karane wala offer.

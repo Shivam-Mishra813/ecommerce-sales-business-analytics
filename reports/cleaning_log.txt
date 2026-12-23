@@ -1,0 +1,9 @@
+Raw rows: 29337
+Missing values (raw):
+unit_price        147
+discount          293
+payment_method    587
+city              296
+Duplicates removed: 290
+Invalid rows removed: 87
+Clean rows: 28960

@@ -1,0 +1,6 @@
+{"version": "0.2.0", "configurations": [
+  {"name": "Run Full Project", "type": "debugpy", "request": "launch",
+   "program": "${workspaceFolder}/run_all.py", "cwd": "${workspaceFolder}", "console": "integratedTerminal"},
+  {"name": "Run Full Project + MySQL", "type": "debugpy", "request": "launch",
+   "program": "${workspaceFolder}/run_all.py", "args": ["--mysql"], "cwd": "${workspaceFolder}", "console": "integratedTerminal"}
+]}
