@@ -1,4 +1,4 @@
-# E-Commerce Sales & Business Performance Analytics
+﻿# E-Commerce Sales & Business Performance Analytics
 
 An end-to-end data analytics project that studies sales, profitability and customer behaviour using Python, Excel and Power BI.
 
@@ -95,7 +95,7 @@ Customers are scored from 1 to 5 on Recency, Frequency and Monetary value, then 
 
 The `sql/` folder contains a MySQL schema with four tables and queries using joins, subqueries, CTEs and window functions.
 
-These scripts have **not yet been run on a MySQL server**. The results above come from the Python pipeline and Power BI.
+The scripts were run successfully on MySQL 8.4. See reports/sql_results.txt for the output.
 
 ## How to Run
 
